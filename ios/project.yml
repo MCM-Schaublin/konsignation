@@ -7,7 +7,7 @@ settings:
   base:
     SWIFT_VERSION: "5.0"
     MARKETING_VERSION: "1.3"
-    CURRENT_PROJECT_VERSION: "8"
+    CURRENT_PROJECT_VERSION: "9"
     DEVELOPMENT_TEAM: "95RDU59NSM"
 targets:
   MCMKonsignation:
@@ -47,7 +47,7 @@ targets:
       properties:
         CFBundleDisplayName: MCM-Konsignation
         CFBundleShortVersionString: "1.3"
-        CFBundleVersion: "8"
+        CFBundleVersion: "9"
         NSExtension:
           NSExtensionPointIdentifier: com.apple.ui-services
           NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
